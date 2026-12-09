@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f9;
+            color: #333;
+        }
+
+        header {
+            background: #22223b;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #4a4e69;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .home {
+            background: #c9ada7;
+            padding: 80px 20px;
+        }
+
+        .home h1 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #22223b;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 15px auto;
+            max-width: 500px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        button {
+            background: #22223b;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background: #4a4e69;
+        }
+
+        footer {
+            background: #22223b;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media(max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .home h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <p>Welcome to My Personal Website</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="home" id="home">
+        <h1>Hello, I'm Poojitha</h1>
+        <p>B.Tech Computer Science Student</p>
+        <p>Welcome to my personal portfolio website!</p>
+        <button onclick="location.href='#about'">
+            Know More
+        </button>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="card">
+            <p>
+                I am a Computer Science Engineering student.
+                I am interested in learning new technologies,
+                web development and improving my technical skills.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="card">
+            <p>HTML</p>
+            <p>CSS</p>
+            <p>Java</p>
+            <p>Python</p>
+            <p>MS Excel</p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="card">
+            <h3>Personal Portfolio</h3>
+            <p>A simple website about me and my skills.</p>
+        </div>
+
+        <div class="card">
+            <h3>Simple Calculator</h3>
+            <p>A calculator to perform basic arithmetic operations.</p>
+        </div>
+
+        <div class="card">
+            <h3>Image Gallery</h3>
+            <p>A website to display images in a gallery format.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="card">
+            <p>Email: papanipoojitha@gmail.com</p>
+            <p>Location: Hyderabad, Telangana</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Poojitha | My Personal Portfolio</p>
+    </footer>
+    <h2 style="text-align:center; color:purple;">
+        Thank You for Visiting My Portfolio!
+    </h2>
+    <script src="script.js"></script>
+</body>
+</html  
